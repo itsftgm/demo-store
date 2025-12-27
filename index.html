@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faisal Store | Premium Courses</title>
+    <style>
+        :root {
+            --primary: #6c5ce7;
+            --dark: #2d3436;
+            --light: #f9f9f9;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light);
+            text-align: center;
+        }
+        header {
+            background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+            color: white;
+            padding: 40px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        h1 { margin: 0; font-size: 2.5rem; }
+        p.subtitle { font-size: 1.2rem; opacity: 0.9; margin-top: 10px; }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+        .course-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            max-width: 350px;
+            transition: transform 0.3s ease;
+        }
+        .course-card:hover { transform: translateY(-10px); }
+        .course-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .course-info { padding: 20px; }
+        .course-info h2 { font-size: 1.4rem; color: var(--dark); margin: 0 0 15px 0; }
+        
+        .buy-btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .buy-btn:hover { background-color: #5849c4; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Faisal Store</h1>
+        <p class="subtitle">Premium Course Store</p>
+    </header>
+
+    <div class="container">
+        <div class="course-card">
+            <img src="https://i.postimg.cc/Gtsm3rMw/images-(19).jpg" alt="YouTube Marketing Course">
+            <div class="course-info">
+                <h2>YouTube Marketing Course</h2>
+                <a href="buy.html" class="buy-btn">Buy Now</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
